@@ -11,12 +11,12 @@
     "edge:deploy": "npm run edge:build && wasmer deploy"
   },
   "dependencies": {
-    "next": "14.0.4",
+    "next": "14.2.35",
     "react": "^18",
     "react-dom": "^18"
   },
   "devDependencies": {
-    "@cloudflare/next-on-pages": "^1.8.5",
+    "@cloudflare/next-on-pages": "^1.13.16",
     "@cloudflare/workers-types": "^4.20240117.0",
     "@types/node": "^20",
     "@types/react": "^18",
